@@ -1,3 +1,132 @@
-__pycache__/
-genaienv/
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production builds
+.next/
+out/
+dist/
+build/
+
+# Env files
 .env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+# NOTE: .terraform.lock.hcl is intentionally NOT ignored.
+# It pins provider versions and must be committed (like package-lock.json).
+
+# Docker
+*.log
+*_log.txt
+backend_debug_log.txt
+backend_start_log.txt
+frontend_debug_log.txt
+
+# Redis dumps
+dump.rdb
+
+# Debug Scripts (Keep local, ignore for Git)
+debug_backend.py
+check_jobs.py
+seed_job.py
+test_premium_email.py
+append_email.py
+test_resume.txt
+*.bat
+
+# Legacy/Extra Folders
+recruiter-agent-main/
+scripts/
+docs/
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
+brain/
+
+# Project-specific excludes
+langfuse_guide.md.resolved
+BRD_and_Architecture_Detailed.md
+BRD.md
+Architecture_Reference_Guide.md
+Project_Architecture_and_BRD.md
+aws_resume_context.md
+Demo_Presentation_Guide.md
+generate_resumes.py
+start_frontend.py
+start_all.py
+start_backend.py
+high_level.py
+backend/get_app.py
+backend/test_prompt.py
+backend/test_screening.py
+backend/test_openai.py
+backend/test_settings.py
+frontend/tsconfig.tsbuildinfo
+frontend/src/app/candidate/scorecard/demo/
+
+# Debug and temporary files
+debug_assessments.py
+debug_db.py
+debug_db.txt
+debug_interview.py
+debug_s3.py
+pdf_content.txt
+langfuse_guide.md.resolved
+
+# Unnecessary files for new repo
+Euron_AWS_Deployment_Bible_v1.0.docx.pdf
+Euron_AWS_Deployment_Bible_v1.0(1).docx
+*.docx
+backend/db/chroma.sqlite3
+walkthrough.md
+infra/terraform/tfplan
+
+
+# Added tests
+backend/test_analytics.py
+backend/test_assessment.py
+backend/test_db_data.py
+login_test.json
+scratch_test_auth.py
+test_login_api.py
+test_login_success.py
+test_register_api.py
